@@ -1,0 +1,2 @@
+2025-11-01T19:30:20+00:00 DEBUG Automattic\WooCommerce\Internal\DataStores\Orders\DataSynchronizer::query_orders_pending_sync_count was called but no order types were registered: it may have been called too early.
+2025-11-01T19:30:20+00:00 DEBUG Automattic\WooCommerce\Internal\DataStores\Orders\DataSynchronizer::query_orders_pending_sync_count was called but no order types were registered: it may have been called too early.
